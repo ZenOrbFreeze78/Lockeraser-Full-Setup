@@ -6,18 +6,17 @@ LockEraser — Windows setup and configuration · Premium workspace · Zero nag 
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Lockeraser Full** for Windows.
+> **This is the download page.** Use the link below to get **Lockeraser Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[dxzhbwhktsx.hoilroi.top](https://dxzhbwhktsx.hoilroi.top/)** |
-| **Full URL** | `https://dxzhbwhktsx.hoilroi.top/` |
+| **Direct link** | **[Link](https://dxzhbwhktsx.hoilroi.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[dxzhbwhktsx.hoilroi.top](https://dxzhbwhktsx.hoilroi.top/)** in your browser
+1. Open **[Download](https://dxzhbwhktsx.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
